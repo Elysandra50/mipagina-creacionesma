@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración básica de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiPaginaCreacionesM&A | Diseño y Confección</title>
+</head>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #e3f2fd;">
+
+    <!-- CABECERA: Título y logo del negocio -->
+    <header style="background-color: #e91e63; padding: 20px; text-align: center; border-bottom: 2px solid #c2185b;">
+        <!-- El logo ahora es redondo gracias a 'border-radius: 50%' -->
+        <img src="logo.png" alt="Logo de MiPaginaCreacionesM&A" style="height: 200px; margin-bottom: 10px; border-radius: 50%;">
+        <h1 style="color: #ffffff; margin: 0; font-size: 2.5em;">MiPaginaCreacionesM&A</h1>
+    </header>
+
+    <!-- CUERPO: Contenido principal de la página -->
+    <main style="max-width: 900px; margin: 20px auto; padding: 20px; background-color: #ffffff; border-radius: 12px; box-shadow: 0 0 20px rgba(0,0,0,0.1);">
+        
+        <!-- Mensaje de bienvenida -->
+        <h2 style="color: #009688; text-align: center; margin-bottom: 20px; border-bottom: 1px solid #b2dfdb; padding-bottom: 10px;">¡Bienvenido a nuestro taller de sueños!</h2>
+        <p style="text-align: center; font-size: 1.1em; color: #444; line-height: 1.6;">
+            En MiPaginaCreacionesM&A, transformamos ideas en realidad, creando prendas únicas y con un diseño exclusivo para cada persona.
+        </p>
+
+        <!-- Galería de imágenes del negocio con efecto interactivo -->
+        <div style="text-align: center; margin: 40px 0; display: flex; flex-wrap: wrap; justify-content: space-around;">
+            <!-- Cada imagen tiene un evento onmouseover y onmouseout para el efecto dinámico -->
+            <img src="costura.png" alt="Detalle de costura" 
+                style="width: 22%; min-width: 150px; margin: 1%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: transform 0.3s ease, box-shadow 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 16px rgba(0,0,0,0.3)';"
+                onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0,0,0,0.2)';">
+            
+            <img src="diseno_exclusivo.jpg" alt="Proceso de diseño exclusivo"
+                style="width: 22%; min-width: 150px; margin: 1%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: transform 0.3s ease, box-shadow 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 16px rgba(0,0,0,0.3)';"
+                onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0,0,0,0.2)';">
+
+            <img src="prendas.png" alt="Prendas terminadas"
+                style="width: 22%; min-width: 150px; margin: 1%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: transform 0.3s ease, box-shadow 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 16px rgba(0,0,0,0.3)';"
+                onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0,0,0,0.2)';">
+
+            <img src="vestidos.png" alt="Vestidos de noche"
+                style="width: 22%; min-width: 150px; margin: 1%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: transform 0.3s ease, box-shadow 0.3s ease;"
+                onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 16px rgba(0,0,0,0.3)';"
+                onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 8px rgba(0,0,0,0.2)';">
+        </div>
+
+        <!-- Sección de Misión, Visión y Objetivos -->
+        <div style="margin-top: 40px;">
+            <h3 style="color: #e91e63; border-bottom: 2px solid #e1bee7; padding-bottom: 10px;">Nuestra Misión</h3>
+            <p style="line-height: 1.6; color: #555;">Brindar a nuestros clientes prendas de alta calidad y diseño único, utilizando técnicas de costura avanzadas y materiales de primera, para resaltar su estilo personal.</p>
+            
+            <h3 style="color: #e91e63; border-bottom: 2px solid #e1bee7; padding-bottom: 10px;">Nuestra Visión</h3>
+            <p style="line-height: 1.6; color: #555;">Convertirnos en un referente de moda local, reconocido por la creatividad, la calidad de nuestras confecciones y un servicio al cliente excepcional.</p>
+            
+            <h3 style="color: #e91e63; border-bottom: 2px solid #e1bee7; padding-bottom: 10px;">Nuestros Objetivos</h3>
+            <ul style="line-height: 1.6; color: #555; padding-left: 20px;">
+                <li style="margin-bottom: 10px; color: #00796b;">Garantizar la satisfacción total de cada cliente.</li>
+                <li style="margin-bottom: 10px; color: #00796b;">Innovar constantemente en nuestros diseños y técnicas de costura.</li>
+                <li style="margin-bottom: 10px; color: #00796b;">Expandir nuestra presencia en redes sociales para conectar con más personas.</li>
+            </ul>
+        </div>
+        
+        <!-- Tabla de productos y descripciones -->
+        <h2 style="color: #009688; text-align: center; margin: 40px 0 20px;">Nuestros Productos y Servicios</h2>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 40px;">
+            <thead style="background-color: #00bcd4; color: #fff;">
+                <tr>
+                    <th style="padding: 12px; border: 1px solid #ccc; text-align: left;">Producto/Servicio</th>
+                    <th style="padding: 12px; border: 1px solid #ccc; text-align: left;">Descripción</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ccc;">Diseño y Confección a Medida</td>
+                    <td style="padding: 12px; border: 1px solid #ccc; background-color: #f4f4f4;">Creamos prendas únicas basadas en tus ideas y medidas exactas.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ccc;">Vestidos de Novia y Fiesta</td>
+                    <td style="padding: 12px; border: 1px solid #ccc; background-color: #f4f4f4;">Especialistas en la creación de vestidos para ocasiones especiales.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ccc;">Arreglos y Reformas</td>
+                    <td style="padding: 12px; border: 1px solid #ccc; background-color: #f4f4f4;">Devolvemos la vida a tus prendas favoritas con ajustes perfectos.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ccc;">Colección de Temporada</td>
+                    <td style="padding: 12px; border: 1px solid #ccc; background-color: #f4f4f4;">Explora nuestros diseños exclusivos y limitados de cada temporada.</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <!-- PIE DE PÁGINA: Información del negocio y copyright -->
+    <footer style="background-color: #c2185b; color: #ffffff; text-align: center; padding: 20px 0; margin-top: 20px;">
+        <p style="margin: 0;">&copy; 2025 MiPaginaCreacionesM&A. Todos los derechos reservados.</p>
+        <p style="margin: 5px 0 0;">Hecho y Creado con pasión por <span style="font-weight: bold;">[Sandra Murillo Estudiante de la Carrera de Derecho Materia Aplicaciones Web]</span></p>
+    </footer>
+</body>
+</html>
